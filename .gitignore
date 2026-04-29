@@ -1,0 +1,23 @@
+.DS_Store
+*.swp
+*.log
+*.bak.*
+
+# Per-machine settings override (not synced — local-only)
+settings.local.json
+
+# Secrets — defense in depth, in addition to never moving these into the repo
+.credentials.json
+*credential*
+*secret*
+*token*
+*.key
+*.pem
+
+# If you use tools that install their own skills under ~/.claude/skills/
+# (e.g., gstack, plugin-managed skill packs), list their skill folder names
+# here so they aren't tracked by your fork.
+#
+# Example:
+# skills/example-managed-skill-1/
+# skills/example-managed-skill-2/
